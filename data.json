@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-17T14:18:00+08:00",
-  "updated_at": "2026-12-17T14:18:00+08:00",
+  "generated_at": "2026-12-17T14:29:00+08:00",
+  "updated_at": "2026-12-17T14:29:00+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "2:18 PM",
+      "last_read": "2:28 PM",
       "business_day_sales": {
         "sales_php": 0,
         "orders": 0,
@@ -27,7 +27,7 @@
         "note": "Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T14:18+08:00",
+        "last_reading_at": "2026-12-17T14:28+08:00",
         "data_until": "14:00"
       },
       "stale": false,
@@ -52,7 +52,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from Brave's Seller Centre screenshot (1:42 PM, data until 13:00). The right-monitor Edge front tab showed the Shopee Order Monitor page, not the dashboard, at 2:14 PM."
+      "stale_reason": "Values are from Brave's Seller Centre screenshot (1:42 PM, data until 13:00). The right-monitor Edge front tab showed the Shopee Order Monitor page, not the dashboard, at 2:26 PM."
     },
     {
       "shop_id": "lazada1",
@@ -60,27 +60,27 @@
       "platform": "lazada",
       "connected": true,
       "source": "Lazada Seller Center (box)",
-      "last_read": "2:14 PM",
+      "last_read": "2:27 PM",
       "stale": false,
       "business_day_sales": {
         "sales_php": 0,
         "orders": 0,
         "partial": true,
         "basis": "calendar_day",
-        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 14:14.",
+        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 14:27.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T14:14+08:00",
-        "data_until": "14:14"
+        "last_reading_at": "2026-12-17T14:27+08:00",
+        "data_until": "14:27"
       }
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261217T1418",
+      "snapshot_id": "shop1-20261217T1428",
       "shop_id": "shop1",
       "business_date": "2026-12-17",
-      "captured_at": "2026-12-17T14:18:00+08:00",
+      "captured_at": "2026-12-17T14:28:00+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 0,
@@ -147,8 +147,8 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "2:18 PM",
-      "source_note": "last read 2:18 PM; Shopee data until 14:00",
+      "last_read": "2:28 PM",
+      "source_note": "last read 2:28 PM; Shopee data until 14:00",
       "data_until": "14:00",
       "to_ship": {
         "count": 1,
@@ -236,13 +236,13 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Last read 1:42 PM; right-monitor Edge was not showing the Seller Centre dashboard at 2:14 PM."
+      "stale_reason": "Last read 1:42 PM; right-monitor Edge was not showing the Seller Centre dashboard at 2:26 PM."
     },
     {
-      "snapshot_id": "lazada1-20261217T1414",
+      "snapshot_id": "lazada1-20261217T1427",
       "shop_id": "lazada1",
       "business_date": "2026-12-17",
-      "captured_at": "2026-12-17T14:14:48+08:00",
+      "captured_at": "2026-12-17T14:27:01+08:00",
       "is_sample": false,
       "source": "Lazada Seller Center (box)",
       "sales_total_php": 0,
@@ -292,7 +292,7 @@
         },
         "total_orders": 0
       },
-      "counts_note": "Lazada: 0 pending pack, 0 pending shipping as of 2:05 PM.",
+      "counts_note": "Lazada: 0 pending pack, 0 pending shipping as of 2:27 PM.",
       "checkpoint_1650": {
         "at": "2026-12-17T16:50:00+08:00",
         "captured_at": null,
@@ -304,8 +304,8 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "2:14 PM",
-      "source_note": "Lazada real-time data till 14:14:48",
+      "last_read": "2:27 PM",
+      "source_note": "Lazada real-time data till 14:27:01",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
@@ -319,21 +319,21 @@
     {
       "notification_id": "lazada1-penalties-20261217-1335",
       "shop_id": "lazada1",
-      "captured_at": "2026-12-17T14:14:48+08:00",
+      "captured_at": "2026-12-17T14:27:01+08:00",
       "severity": "warning",
       "category": "penalty_points",
       "title": "Lazada: 7 ongoing penalties",
-      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 2:14 PM.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 2:27 PM.",
       "due_at": null
     },
     {
       "notification_id": "lazada1-breachfee-20261217-1335",
       "shop_id": "lazada1",
-      "captured_at": "2026-12-17T14:14:48+08:00",
+      "captured_at": "2026-12-17T14:27:01+08:00",
       "severity": "warning",
       "category": "late_shipment",
       "title": "Lazada: 1 order with breach fee",
-      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 2:14 PM.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 2:27 PM.",
       "due_at": null
     },
     {
@@ -373,7 +373,7 @@
     "start": "2026-12-16T17:30+08:00",
     "end": "2026-12-17T17:30+08:00",
     "label": "Sales (5:30 PM Dec 16 – 5:30 PM Dec 17)",
-    "as_of_reading": "2026-12-17T14:18+08:00",
+    "as_of_reading": "2026-12-17T14:28+08:00",
     "total_sales_php": 8964,
     "total_orders": 29,
     "calendar_day_total_sales_php": 8964,
@@ -390,7 +390,7 @@
         "note": "Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T14:18+08:00",
+        "last_reading_at": "2026-12-17T14:28+08:00",
         "data_until": "14:00"
       },
       {
@@ -420,6 +420,6 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-17T14:18:47+08:00"
+    "computed_at": "2026-12-17T14:28:52+08:00"
   }
 }
