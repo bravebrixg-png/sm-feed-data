@@ -27,7 +27,7 @@
         "note": "Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T17:03+08:00",
+        "last_reading_at": "2026-12-17T17:09+08:00",
         "data_until": "17:00"
       },
       "stale": false,
@@ -63,17 +63,15 @@
       "last_read": "5:03 PM",
       "stale": false,
       "business_day_sales": {
-        "sales_php": 0,
-        "orders": 0,
+        "sales_php": null,
+        "orders": null,
         "partial": true,
-        "basis": "calendar_day",
-        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 17:02.",
-        "calendar_day_sales_php": 0,
-        "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T17:03:00+08:00",
-        "data_until": "17:02",
-        "shop_id": "lazada1",
-        "label": "LAZADA — PET PROTEK MAIN"
+        "basis": null,
+        "note": "No reading today yet for lazada1.",
+        "calendar_day_sales_php": null,
+        "calendar_day_orders": null,
+        "last_reading_at": null,
+        "data_until": null
       }
     }
   ],
@@ -376,12 +374,12 @@
     "start": "2026-12-16T17:30+08:00",
     "end": "2026-12-17T17:30+08:00",
     "label": "Sales (5:30 PM Dec 16 – 5:30 PM Dec 17)",
-    "as_of_reading": "2026-12-17T17:03+08:00",
+    "as_of_reading": "2026-12-17T17:09+08:00",
     "total_sales_php": 8964,
     "total_orders": 29,
     "calendar_day_total_sales_php": 8964,
     "partial": true,
-    "note": "TRESDOGS: Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today. PETPROTEK MAIN: Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today.",
+    "note": "TRESDOGS: Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today. PETPROTEK MAIN: Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today. lazada1: No reading today yet for lazada1.",
     "shops": [
       {
         "shop_id": "shop1",
@@ -393,7 +391,7 @@
         "note": "Missing yesterday's 5:30 PM reading and last night's end-of-day (~11:55 PM) reading; counting since 12:00 AM. Full 5:30 PM-to-5:30 PM count starts at 5:30 PM today.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T17:03+08:00",
+        "last_reading_at": "2026-12-17T17:09+08:00",
         "data_until": "17:00"
       },
       {
@@ -410,19 +408,19 @@
         "data_until": "13:00"
       },
       {
-        "sales_php": 0,
-        "orders": 0,
-        "partial": true,
-        "basis": "calendar_day",
-        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 17:02.",
-        "calendar_day_sales_php": 0,
-        "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T17:03:00+08:00",
-        "data_until": "17:02",
         "shop_id": "lazada1",
-        "label": "LAZADA — PET PROTEK MAIN"
+        "label": "lazada1",
+        "sales_php": null,
+        "orders": null,
+        "partial": true,
+        "basis": null,
+        "note": "No reading today yet for lazada1.",
+        "calendar_day_sales_php": null,
+        "calendar_day_orders": null,
+        "last_reading_at": null,
+        "data_until": null
       }
     ],
-    "computed_at": "2026-12-17T17:03:00+08:00"
+    "computed_at": "2026-12-17T17:09:23+08:00"
   }
 }
