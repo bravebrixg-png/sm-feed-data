@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-17T22:43:00+08:00",
-  "updated_at": "2026-12-17T22:43:00+08:00",
+  "generated_at": "2026-12-17T22:49:00+08:00",
+  "updated_at": "2026-12-17T22:49:00+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,10 +18,8 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "10:43 PM",
+      "last_read": "10:49 PM",
       "business_day_sales": {
-        "shop_id": "shop1",
-        "label": "TRESDOGS",
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 16 – 5:30 PM Dec 17)",
           "sales_php": null,
@@ -35,8 +33,10 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T22:43+08:00",
-        "data_until": "22:00"
+        "last_reading_at": "2026-12-17T22:49+08:00",
+        "data_until": "22:00",
+        "shop_id": "shop1",
+        "label": "TRESDOGS"
       },
       "stale": false,
       "data_until": "22:00"
@@ -52,7 +52,7 @@
         "orders": 29,
         "partial": true,
         "basis": "calendar_day",
-        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM (data until 13:00), before the 5:30 PM cut. Right-monitor Edge was not showing the dashboard at 10:41 PM.",
+        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM (data until 13:00), before the 5:30 PM cut. Right-monitor Edge was not showing the dashboard at 10:47 PM.",
         "calendar_day_sales_php": 8964,
         "calendar_day_orders": 29,
         "last_reading_at": "2026-12-17T13:42+08:00",
@@ -69,7 +69,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM, data until 13:00). The right-monitor Edge front tab showed the Shopee Order Monitor page, not the dashboard, at 10:41 PM."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM, data until 13:00). The right-monitor Edge front tab showed the Shopee Order Monitor page, not the dashboard, at 10:47 PM."
     },
     {
       "shop_id": "lazada1",
@@ -77,7 +77,7 @@
       "platform": "lazada",
       "connected": true,
       "source": "Lazada Seller Center (box)",
-      "last_read": "10:43 PM",
+      "last_read": "10:49 PM",
       "stale": false,
       "business_day_sales": {
         "closed_business_day": {
@@ -90,23 +90,23 @@
         "orders": 0,
         "partial": false,
         "basis": "since_1730_today",
-        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 22:40. Calendar-day revenue is 0, so sales since 5:30 PM are 0.",
+        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 22:48. Calendar-day revenue is 0, so sales since 5:30 PM are 0.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T22:43:00+08:00",
-        "data_until": "22:40",
+        "last_reading_at": "2026-12-17T22:49:00+08:00",
+        "data_until": "22:48",
         "shop_id": "lazada1",
         "label": "LAZADA — PET PROTEK MAIN"
       },
-      "data_until": "22:40"
+      "data_until": "22:48"
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261217T2243",
+      "snapshot_id": "shop1-20261217T2249",
       "shop_id": "shop1",
       "business_date": "2026-12-17",
-      "captured_at": "2026-12-17T22:43:00+08:00",
+      "captured_at": "2026-12-17T22:49:00+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 0,
@@ -173,8 +173,8 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "10:43 PM",
-      "source_note": "last read 10:43 PM; Shopee data until 22:00",
+      "last_read": "10:49 PM",
+      "source_note": "last read 10:49 PM; Shopee data until 22:00",
       "data_until": "22:00",
       "to_ship": {
         "count": 0,
@@ -262,13 +262,13 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Last read 1:42 PM; right-monitor Edge was not showing the Seller Centre dashboard at 10:26 PM."
+      "stale_reason": "Last read 1:42 PM; right-monitor Edge was not showing the Seller Centre dashboard at 10:47 PM."
     },
     {
-      "snapshot_id": "lazada1-20261217T2243",
+      "snapshot_id": "lazada1-20261217T2249",
       "shop_id": "lazada1",
       "business_date": "2026-12-17",
-      "captured_at": "2026-12-17T22:43:00+08:00",
+      "captured_at": "2026-12-17T22:49:00+08:00",
       "is_sample": false,
       "source": "Lazada Seller Center (box)",
       "sales_total_php": 0,
@@ -276,7 +276,7 @@
       "dashboard": {
         "revenue_php": 0,
         "orders": 0,
-        "visitors": 0,
+        "visitors": 9,
         "unpaid": 0,
         "pending_pack": 0,
         "pending_shipping": 0,
@@ -318,7 +318,7 @@
         },
         "total_orders": 0
       },
-      "counts_note": "Lazada: 0 unpaid, 0 pending pack, 0 pending shipping as of 10:43 PM.",
+      "counts_note": "Lazada: 0 unpaid, 0 pending pack, 0 pending shipping as of 10:49 PM.",
       "checkpoint_1650": {
         "at": "2026-12-17T16:50:00+08:00",
         "captured_at": null,
@@ -330,15 +330,15 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "10:43 PM",
-      "source_note": "Lazada real-time data till 22:40:59",
+      "last_read": "10:49 PM",
+      "source_note": "Lazada real-time data till 22:48:47",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
         "status": "0 pending pack, 0 pending shipping"
       },
       "platform": "lazada",
-      "data_until": "22:40"
+      "data_until": "22:48"
     }
   ],
   "daily_summaries": [],
@@ -346,21 +346,21 @@
     {
       "notification_id": "lazada1-penalties-20261217-1335",
       "shop_id": "lazada1",
-      "captured_at": "2026-12-17T22:43:00+08:00",
+      "captured_at": "2026-12-17T22:49:00+08:00",
       "severity": "warning",
       "category": "penalty_points",
       "title": "Lazada: 7 ongoing penalties",
-      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 10:43 PM.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 10:49 PM.",
       "due_at": null
     },
     {
       "notification_id": "lazada1-breachfee-20261217-1335",
       "shop_id": "lazada1",
-      "captured_at": "2026-12-17T22:43:00+08:00",
+      "captured_at": "2026-12-17T22:49:00+08:00",
       "severity": "warning",
       "category": "late_shipment",
       "title": "Lazada: 1 order with breach fee",
-      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 10:43 PM.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 10:49 PM.",
       "due_at": null
     },
     {
@@ -400,7 +400,7 @@
     "start": "2026-12-17T17:30+08:00",
     "end": "2026-12-18T17:30+08:00",
     "label": "Sales (5:30 PM Dec 17 – 5:30 PM Dec 18)",
-    "as_of_reading": "2026-12-17T22:43:00+08:00",
+    "as_of_reading": "2026-12-17T22:49:00+08:00",
     "total_sales_php": 8964,
     "total_orders": 29,
     "calendar_day_total_sales_php": 8964,
@@ -408,8 +408,6 @@
     "note": "PETPROTEK MAIN values are stale (last readable 1:42 PM), so the combined total is partial.",
     "shops": [
       {
-        "shop_id": "shop1",
-        "label": "TRESDOGS",
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 16 – 5:30 PM Dec 17)",
           "sales_php": null,
@@ -423,15 +421,17 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T22:43+08:00",
-        "data_until": "22:00"
+        "last_reading_at": "2026-12-17T22:49+08:00",
+        "data_until": "22:00",
+        "shop_id": "shop1",
+        "label": "TRESDOGS"
       },
       {
         "sales_php": 8964,
         "orders": 29,
         "partial": true,
         "basis": "calendar_day",
-        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM (data until 13:00), before the 5:30 PM cut. Right-monitor Edge was not showing the dashboard at 10:15 PM.",
+        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM (data until 13:00), before the 5:30 PM cut. Right-monitor Edge was not showing the dashboard at 10:47 PM.",
         "calendar_day_sales_php": 8964,
         "calendar_day_orders": 29,
         "last_reading_at": "2026-12-17T13:42+08:00",
@@ -457,16 +457,16 @@
         "orders": 0,
         "partial": false,
         "basis": "since_1730_today",
-        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 22:40. Calendar-day revenue is 0, so sales since 5:30 PM are 0.",
+        "note": "Lazada Revenue Today and Orders from Business Advisor, real time till 22:48. Calendar-day revenue is 0, so sales since 5:30 PM are 0.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-17T22:43:00+08:00",
-        "data_until": "22:40",
+        "last_reading_at": "2026-12-17T22:49:00+08:00",
+        "data_until": "22:48",
         "shop_id": "lazada1",
         "label": "LAZADA — PET PROTEK MAIN"
       }
     ],
-    "computed_at": "2026-12-17T22:43:00+08:00",
+    "computed_at": "2026-12-17T22:49:00+08:00",
     "closed_business_day": {
       "label": "Sales (5:30 PM Dec 16 – 5:30 PM Dec 17)",
       "total_sales_php": null
