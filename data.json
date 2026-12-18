@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-18T18:58:00+08:00",
-  "updated_at": "2026-12-18T18:58:00+08:00",
+  "generated_at": "2026-12-18T19:10:00+08:00",
+  "updated_at": "2026-12-18T19:10:00+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "6:58 PM",
+      "last_read": "7:10 PM",
       "business_day_sales": {
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 17 – 5:30 PM Dec 18)",
@@ -33,11 +33,11 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-18T18:59+08:00",
-        "data_until": "18:00"
+        "last_reading_at": "2026-12-18T19:08+08:00",
+        "data_until": "19:00"
       },
       "stale": false,
-      "data_until": "18:00"
+      "data_until": "19:00"
     },
     {
       "shop_id": "shop2",
@@ -50,7 +50,7 @@
         "orders": 29,
         "partial": true,
         "basis": "calendar_day",
-        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). Right-monitor Edge showed the Shopee Order Monitor page, partly covered by a chat window, not the dashboard, at 6:58 PM Dec 18. Values kept are from Dec 17. No reading for the new business day that started 5:30 PM Dec 18.",
+        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). Right-monitor Edge showed the Shopee Order Monitor page, partly covered by a chat window, not the dashboard, at 7:10 PM Dec 18. Values kept are from Dec 17. No reading for the new business day that started 5:30 PM Dec 18.",
         "calendar_day_sales_php": 8964,
         "calendar_day_orders": 29,
         "last_reading_at": "2026-12-17T13:42+08:00",
@@ -67,7 +67,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). The right-monitor Edge was still showing the Shopee Order Monitor page, partly covered by a chat window, not the Seller Centre dashboard, at 6:58 PM Dec 18."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). The right-monitor Edge was still showing the Shopee Order Monitor page, partly covered by a chat window, not the Seller Centre dashboard, at 7:10 PM Dec 18."
     },
     {
       "shop_id": "lazada1",
@@ -88,7 +88,7 @@
         "orders": 0,
         "partial": false,
         "basis": "since_1730_today",
-        "note": "Stale: Lazada Seller Center was signed out at 6:58 PM Dec 18, so these are the last readings from 11:02 PM Dec 17 (real time till 23:01). No reading for the new business day that started 5:30 PM Dec 18.",
+        "note": "Stale: Lazada Seller Center was signed out at 7:10 PM Dec 18, so these are the last readings from 11:02 PM Dec 17 (real time till 23:01). No reading for the new business day that started 5:30 PM Dec 18.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
         "last_reading_at": "2026-12-17T23:02:00+08:00",
@@ -98,15 +98,15 @@
         "stale": true
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 6:58 PM Dec 18. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 7:10 PM Dec 18. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261218T1858",
+      "snapshot_id": "shop1-20261218T1910",
       "shop_id": "shop1",
       "business_date": "2026-12-18",
-      "captured_at": "2026-12-18T18:58:00+08:00",
+      "captured_at": "2026-12-18T19:10:00+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 0,
@@ -117,13 +117,13 @@
         "return_refund_cancel": 0,
         "sales_today_php": 0,
         "orders": 0,
-        "visitors": 19,
+        "visitors": 22,
         "shop_performance": "Good",
         "shop_performance_note": "2 metrics did not meet target",
         "penalty_points": 2,
         "penalty_points_period": "09/28/2026 to 12/27/2026",
         "banned_deboosted": 0,
-        "product_clicks": 5,
+        "product_clicks": 7,
         "ongoing_appeal": 1
       },
       "counts": {
@@ -173,9 +173,9 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "6:58 PM",
-      "source_note": "reading 6:58 PM; Shopee data until 18:00",
-      "data_until": "18:00",
+      "last_read": "7:10 PM",
+      "source_note": "reading 7:10 PM; Shopee data until 19:00",
+      "data_until": "19:00",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
@@ -263,7 +263,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). The right-monitor Edge was still showing the Shopee Order Monitor page, partly covered by a chat window, not the Seller Centre dashboard, at 6:58 PM Dec 18."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). The right-monitor Edge was still showing the Shopee Order Monitor page, partly covered by a chat window, not the Seller Centre dashboard, at 7:10 PM Dec 18."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
@@ -332,7 +332,7 @@
       "orders_included": false,
       "orders": [],
       "last_read": "11:02 PM",
-      "source_note": "STALE. Lazada signed out at 6:58 PM Dec 18. Last real-time data till 23:01 Dec 17.",
+      "source_note": "STALE. Lazada signed out at 7:10 PM Dec 18. Last real-time data till 23:01 Dec 17.",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
@@ -341,7 +341,7 @@
       "platform": "lazada",
       "data_until": "23:01",
       "stale": true,
-      "stale_reason": "Lazada Seller Center was still signed out at 6:58 PM Dec 18. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 7:10 PM Dec 18. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "daily_summaries": [],
@@ -353,7 +353,7 @@
       "severity": "warning",
       "category": "penalty_points",
       "title": "Lazada: 7 ongoing penalties",
-      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM. Stale: Lazada was signed out at 6:58 PM Dec 18; last read 11:02 PM Dec 17.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM. Stale: Lazada was signed out at 7:10 PM Dec 18; last read 11:02 PM Dec 17.",
       "due_at": null
     },
     {
@@ -363,7 +363,7 @@
       "severity": "warning",
       "category": "late_shipment",
       "title": "Lazada: 1 order with breach fee",
-      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM. Stale: Lazada was signed out at 6:58 PM Dec 18; last read 11:02 PM Dec 17.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM. Stale: Lazada was signed out at 7:10 PM Dec 18; last read 11:02 PM Dec 17.",
       "due_at": null
     },
     {
@@ -403,12 +403,12 @@
     "start": "2026-12-18T17:30+08:00",
     "end": "2026-12-19T17:30+08:00",
     "label": "Sales (5:30 PM Dec 18 – 5:30 PM Dec 19)",
-    "as_of_reading": "2026-12-18T18:59+08:00",
+    "as_of_reading": "2026-12-18T19:08+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 0,
     "partial": true,
-    "note": "Partial: PETPROTEK MAIN is stale (last readable 1:42 PM Dec 17) and Lazada is stale (signed out at 6:58 PM Dec 18; last read 11:02 PM Dec 17). Neither has a reading for the business day that started 5:30 PM Dec 18. TRESDOGS is current.",
+    "note": "Partial: PETPROTEK MAIN is stale (last readable 1:42 PM Dec 17) and Lazada is stale (signed out at 7:10 PM Dec 18; last read 11:02 PM Dec 17). Neither has a reading for the business day that started 5:30 PM Dec 18. TRESDOGS is current.",
     "shops": [
       {
         "shop_id": "shop1",
@@ -426,15 +426,15 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-18T18:59+08:00",
-        "data_until": "18:00"
+        "last_reading_at": "2026-12-18T19:08+08:00",
+        "data_until": "19:00"
       },
       {
         "sales_php": 8964,
         "orders": 29,
         "partial": true,
         "basis": "calendar_day",
-        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). Right-monitor Edge showed the Shopee Order Monitor page, partly covered by a chat window, not the dashboard, at 6:58 PM Dec 18. Values kept are from Dec 17. No reading for the new business day that started 5:30 PM Dec 18.",
+        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). Right-monitor Edge showed the Shopee Order Monitor page, partly covered by a chat window, not the dashboard, at 7:10 PM Dec 18. Values kept are from Dec 17. No reading for the new business day that started 5:30 PM Dec 18.",
         "calendar_day_sales_php": 8964,
         "calendar_day_orders": 29,
         "last_reading_at": "2026-12-17T13:42+08:00",
@@ -460,7 +460,7 @@
         "orders": 0,
         "partial": false,
         "basis": "since_1730_today",
-        "note": "Stale: Lazada Seller Center was signed out at 6:58 PM Dec 18, so these are the last readings from 11:02 PM Dec 17 (real time till 23:01). No reading for the new business day that started 5:30 PM Dec 18.",
+        "note": "Stale: Lazada Seller Center was signed out at 7:10 PM Dec 18, so these are the last readings from 11:02 PM Dec 17 (real time till 23:01). No reading for the new business day that started 5:30 PM Dec 18.",
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
         "last_reading_at": "2026-12-17T23:02:00+08:00",
@@ -470,7 +470,7 @@
         "stale": true
       }
     ],
-    "computed_at": "2026-12-18T18:59:17+08:00",
+    "computed_at": "2026-12-18T19:08:45+08:00",
     "closed_business_day": {
       "label": "Sales (5:30 PM Dec 17 – 5:30 PM Dec 18)",
       "total_sales_php": null
