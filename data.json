@@ -409,7 +409,7 @@
     "total_orders": 0,
     "calendar_day_total_sales_php": 0,
     "partial": true,
-    "note": "PETPROTEK MAIN: No reading yet after 5:30 PM for PETPROTEK MAIN. lazada1: No reading yet after 5:30 PM for lazada1.",
+    "note": "Partial: PETPROTEK MAIN is stale (last readable 1:42 PM Dec 17) and Lazada is stale (last read 11:02 PM Dec 17). Neither has a reading for the business day that started 5:30 PM Dec 19. TRESDOGS reading 10:15 PM Dec 19 is current.",
     "shops": [
       {
         "shop_id": "shop1",
