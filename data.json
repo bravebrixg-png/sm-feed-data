@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-20T22:58:00+08:00",
-  "updated_at": "2026-12-20T22:58:00+08:00",
+  "generated_at": "2026-12-20T23:59:00+08:00",
+  "updated_at": "2026-12-20T23:59:00+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "10:58 PM",
+      "last_read": "11:59 PM",
       "business_day_sales": {
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 19 – 5:30 PM Dec 20)",
@@ -33,11 +33,11 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-20T23:03+08:00",
-        "data_until": "22:00"
+        "last_reading_at": "2026-12-20T23:59+08:00",
+        "data_until": "23:00"
       },
       "stale": false,
-      "data_until": "22:00"
+      "data_until": "23:00"
     },
     {
       "shop_id": "shop2",
@@ -64,7 +64,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). Brave's PC (DESKTOP-EF6DRLK) was offline at 10:58 PM Dec 20, so PETPROTEK MAIN could not be read."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). Brave's PC (DESKTOP-EF6DRLK) was offline at 11:59 PM Dec 20, so PETPROTEK MAIN could not be read for the end-of-day reading."
     },
     {
       "shop_id": "lazada1",
@@ -97,10 +97,10 @@
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261220T2258",
+      "snapshot_id": "shop1-20261220T2359",
       "shop_id": "shop1",
       "business_date": "2026-12-20",
-      "captured_at": "2026-12-20T22:58:00+08:00",
+      "captured_at": "2026-12-20T23:59:00+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 0,
@@ -111,13 +111,13 @@
         "return_refund_cancel": 0,
         "sales_today_php": 0,
         "orders": 0,
-        "visitors": 52,
+        "visitors": 55,
         "shop_performance": "Good",
         "shop_performance_note": "2 metrics did not meet target",
         "penalty_points": 2,
         "penalty_points_period": "09/28/2026 to 12/27/2026",
         "banned_deboosted": 0,
-        "product_clicks": 16,
+        "product_clicks": 17,
         "ongoing_appeal": 1,
         "conversion_rate_pct": 0
       },
@@ -168,9 +168,9 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "10:58 PM",
-      "source_note": "Seller Centre dashboard 10:58 PM Dec 20; Shopee data until 22:00",
-      "data_until": "22:00",
+      "last_read": "11:59 PM",
+      "source_note": "Seller Centre dashboard 11:59 PM Dec 20 (end-of-day reading); Shopee data until 23:00",
+      "data_until": "23:00",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
@@ -258,7 +258,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). Brave's PC (DESKTOP-EF6DRLK) was offline at 10:58 PM Dec 20, so PETPROTEK MAIN could not be read."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). Brave's PC (DESKTOP-EF6DRLK) was offline at 11:59 PM Dec 20, so PETPROTEK MAIN could not be read for the end-of-day reading."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
@@ -408,7 +408,7 @@
     "start": "2026-12-20T17:30+08:00",
     "end": "2026-12-21T17:30+08:00",
     "label": "Sales (5:30 PM Dec 20 – 5:30 PM Dec 21)",
-    "as_of_reading": "2026-12-20T23:03+08:00",
+    "as_of_reading": "2026-12-20T23:59+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 0,
@@ -431,8 +431,8 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-20T23:03+08:00",
-        "data_until": "22:00"
+        "last_reading_at": "2026-12-20T23:59+08:00",
+        "data_until": "23:00"
       },
       {
         "shop_id": "shop2",
@@ -473,7 +473,7 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-20T23:03:01+08:00",
+    "computed_at": "2026-12-21T00:00:31+08:00",
     "closed_business_day": {
       "label": "Sales (5:30 PM Dec 19 – 5:30 PM Dec 20)",
       "total_sales_php": null
