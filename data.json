@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-20T09:51:00+08:00",
-  "updated_at": "2026-12-20T09:51:00+08:00",
+  "generated_at": "2026-12-20T09:57:00+08:00",
+  "updated_at": "2026-12-20T09:57:00+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "9:51 AM",
+      "last_read": "9:57 AM",
       "business_day_sales": {
         "sales_php": 0,
         "orders": 0,
@@ -27,7 +27,7 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-20T09:51+08:00",
+        "last_reading_at": "2026-12-20T09:57+08:00",
         "data_until": "09:00"
       },
       "stale": false,
@@ -44,7 +44,7 @@
         "orders": null,
         "partial": true,
         "basis": null,
-        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). At 9:51 AM Dec 20 the right monitor did not show the Seller Centre dashboard.",
+        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). At 9:57 AM Dec 20 the right monitor did not show the Seller Centre dashboard.",
         "calendar_day_sales_php": null,
         "calendar_day_orders": null,
         "last_reading_at": null,
@@ -53,7 +53,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). Brave's PC was online at 9:51 AM Dec 20, but the Edge Seller Centre dashboard was not the visible window on the right monitor, so PETPROTEK MAIN could not be read."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). Brave's PC was online at 9:57 AM Dec 20, but the Edge Seller Centre dashboard was not the visible window on the right monitor, so PETPROTEK MAIN could not be read."
     },
     {
       "shop_id": "lazada1",
@@ -68,22 +68,22 @@
         "orders": null,
         "partial": true,
         "basis": null,
-        "note": "Stale: Lazada Seller Center signed out at 9:51 AM Dec 20. Last successful read 11:02 PM Dec 17.",
+        "note": "Stale: Lazada Seller Center signed out at 9:57 AM Dec 20. Last successful read 11:02 PM Dec 17.",
         "calendar_day_sales_php": null,
         "calendar_day_orders": null,
         "last_reading_at": null,
         "data_until": null
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 9:51 AM Dec 20. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 9:57 AM Dec 20. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261220T0951",
+      "snapshot_id": "shop1-20261220T0957",
       "shop_id": "shop1",
       "business_date": "2026-12-20",
-      "captured_at": "2026-12-20T09:51:00+08:00",
+      "captured_at": "2026-12-20T09:57:00+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 0,
@@ -151,8 +151,8 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "9:51 AM",
-      "source_note": "Seller Centre dashboard 8:01 AM Dec 20; Shopee data until 08:00",
+      "last_read": "9:57 AM",
+      "source_note": "Seller Centre dashboard 9:57 AM Dec 20; Shopee data until 09:00",
       "data_until": "09:00",
       "to_ship": {
         "count": 0,
@@ -381,12 +381,12 @@
     "start": "2026-12-19T17:30+08:00",
     "end": "2026-12-20T17:30+08:00",
     "label": "Sales (5:30 PM Dec 19 – 5:30 PM Dec 20)",
-    "as_of_reading": "2026-12-20T09:51+08:00",
+    "as_of_reading": "2026-12-20T09:57+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 0,
     "partial": true,
-    "note": "Partial: PETPROTEK MAIN is stale (right monitor did not show its dashboard at 9:51 AM Dec 20; last readable 1:42 PM Dec 17). Lazada is stale (signed out at 9:51 AM Dec 20; last read 11:02 PM Dec 17).",
+    "note": "Partial: PETPROTEK MAIN is stale (right monitor did not show its dashboard at 9:57 AM Dec 20; last readable 1:42 PM Dec 17). Lazada is stale (signed out at 9:57 AM Dec 20; last read 11:02 PM Dec 17).",
     "shops": [
       {
         "shop_id": "shop1",
@@ -398,7 +398,7 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-20T09:51+08:00",
+        "last_reading_at": "2026-12-20T09:57+08:00",
         "data_until": "09:00"
       },
       {
@@ -408,12 +408,11 @@
         "orders": null,
         "partial": true,
         "basis": null,
-        "note": "Stale: last readable PETPROTEK MAIN dashboard was 1:42 PM Dec 17 (data until 13:00). At 9:51 AM Dec 20 the right monitor did not show the Seller Centre dashboard.",
+        "note": "No reading today yet for PETPROTEK MAIN.",
         "calendar_day_sales_php": null,
         "calendar_day_orders": null,
         "last_reading_at": null,
-        "data_until": null,
-        "stale": true
+        "data_until": null
       },
       {
         "shop_id": "lazada1",
@@ -422,13 +421,13 @@
         "orders": null,
         "partial": true,
         "basis": null,
-        "note": "Stale: Lazada Seller Center signed out at 9:51 AM Dec 20. Last successful read 11:02 PM Dec 17.",
+        "note": "No reading today yet for lazada1.",
         "calendar_day_sales_php": null,
         "calendar_day_orders": null,
         "last_reading_at": null,
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-20T09:51:28+08:00"
+    "computed_at": "2026-12-20T09:57:00+08:00"
   }
 }
