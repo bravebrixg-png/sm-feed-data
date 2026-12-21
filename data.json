@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-21T21:33+08:00",
-  "updated_at": "2026-12-21T21:33+08:00",
+  "generated_at": "2026-12-21T21:42+08:00",
+  "updated_at": "2026-12-21T21:42+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "9:33 PM",
+      "last_read": "9:42 PM",
       "business_day_sales": {
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 20 – 5:30 PM Dec 21)",
@@ -33,7 +33,7 @@
         "note": null,
         "calendar_day_sales_php": 279,
         "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-21T21:33+08:00",
+        "last_reading_at": "2026-12-21T21:42+08:00",
         "data_until": "21:00"
       },
       "stale": false,
@@ -64,7 +64,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 9:33 PM Dec 21 Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured and PETPROTEK MAIN could not be read."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 9:42 PM Dec 21 Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured and PETPROTEK MAIN could not be read."
     },
     {
       "shop_id": "lazada1",
@@ -92,15 +92,15 @@
         "data_until": null
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 9:33 PM Dec 21. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 9:42 PM Dec 21. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261221T2133",
+      "snapshot_id": "shop1-20261221T2142",
       "shop_id": "shop1",
       "business_date": "2026-12-21",
-      "captured_at": "2026-12-21T21:33+08:00",
+      "captured_at": "2026-12-21T21:42+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 279,
@@ -120,9 +120,9 @@
         "product_clicks": 12,
         "ongoing_appeal": 0,
         "conversion_rate_pct": 8.33,
-        "ads_credit_php": 899.85,
+        "ads_credit_php": 899.66,
         "ads_sales_php": 279,
-        "ads_roas": 3.74
+        "ads_roas": 3.73
       },
       "counts": {
         "by_bucket": {
@@ -177,7 +177,7 @@
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
-        "status": "To Ship 0; Shipping (1), order is being shipped to buyer, as of 9:33 PM Dec 21; overdue 0, ship by today 0",
+        "status": "To Ship 0; Shipping (1), order is being shipped to buyer, as of 9:42 PM Dec 21; overdue 0, ship by today 0",
         "countdown_text": ""
       },
       "stale": false
@@ -382,7 +382,7 @@
       "severity": "warning",
       "category": "penalty_points",
       "title": "Lazada: 7 ongoing penalties",
-      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM Dec 17. Stale: Lazada was signed out at 9:33 PM Dec 21; last read 11:02 PM Dec 17.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM Dec 17. Stale: Lazada was signed out at 9:42 PM Dec 21; last read 11:02 PM Dec 17.",
       "due_at": null
     },
     {
@@ -392,7 +392,7 @@
       "severity": "warning",
       "category": "late_shipment",
       "title": "Lazada: 1 order with breach fee",
-      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM Dec 17. Stale: Lazada was signed out at 9:33 PM Dec 21; last read 11:02 PM Dec 17.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM Dec 17. Stale: Lazada was signed out at 9:42 PM Dec 21; last read 11:02 PM Dec 17.",
       "due_at": null
     },
     {
@@ -432,7 +432,7 @@
     "start": "2026-12-21T17:30+08:00",
     "end": "2026-12-22T17:30+08:00",
     "label": "Sales (5:30 PM Dec 21 – 5:30 PM Dec 22)",
-    "as_of_reading": "2026-12-21T21:33+08:00",
+    "as_of_reading": "2026-12-21T21:42+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 279,
@@ -455,7 +455,7 @@
         "note": null,
         "calendar_day_sales_php": 279,
         "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-21T21:33+08:00",
+        "last_reading_at": "2026-12-21T21:42+08:00",
         "data_until": "21:00"
       },
       {
@@ -497,7 +497,7 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-21T21:33:32+08:00",
+    "computed_at": "2026-12-21T21:42:54+08:00",
     "closed_business_day": {
       "label": "Sales (5:30 PM Dec 20 – 5:30 PM Dec 21)",
       "total_sales_php": null
