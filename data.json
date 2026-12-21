@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-21T09:30:00+08:00",
-  "updated_at": "2026-12-21T09:30:00+08:00",
+  "generated_at": "2026-12-21T09:37:00+08:00",
+  "updated_at": "2026-12-21T09:37:00+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "9:30 AM",
+      "last_read": "9:37 AM",
       "business_day_sales": {
         "sales_php": 0,
         "orders": 0,
@@ -27,7 +27,7 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-21T09:32+08:00",
+        "last_reading_at": "2026-12-21T09:39+08:00",
         "data_until": "09:00"
       },
       "stale": false,
@@ -52,7 +52,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 9:29 AM Dec 21 the right-monitor capture on Brave's PC showed another app (Messenger), not the Seller Centre dashboard, so PETPROTEK MAIN could not be read."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 9:36 AM Dec 21 the right-monitor capture on Brave's PC showed another app (Messenger), not the Seller Centre dashboard, so PETPROTEK MAIN could not be read."
     },
     {
       "shop_id": "lazada1",
@@ -74,15 +74,15 @@
         "data_until": null
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 9:30 AM Dec 21. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 9:37 AM Dec 21. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261221T0930",
+      "snapshot_id": "shop1-20261221T0937",
       "shop_id": "shop1",
       "business_date": "2026-12-21",
-      "captured_at": "2026-12-21T09:30:00+08:00",
+      "captured_at": "2026-12-21T09:37:00+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
       "sales_total_php": 0,
@@ -150,8 +150,8 @@
       },
       "orders_included": false,
       "orders": [],
-      "last_read": "9:30 AM",
-      "source_note": "Seller Centre dashboard 9:30 AM Dec 21; Shopee data until 09:00",
+      "last_read": "9:37 AM",
+      "source_note": "Seller Centre dashboard 9:37 AM Dec 21; Shopee data until 09:00",
       "data_until": "09:00",
       "to_ship": {
         "count": 0,
@@ -240,7 +240,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 9:29 AM Dec 21 the right-monitor capture on Brave's PC showed another app (Messenger), not the Seller Centre dashboard, so PETPROTEK MAIN could not be read."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 9:36 AM Dec 21 the right-monitor capture on Brave's PC showed another app (Messenger), not the Seller Centre dashboard, so PETPROTEK MAIN could not be read."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
@@ -309,7 +309,7 @@
       "orders_included": false,
       "orders": [],
       "last_read": "11:02 PM",
-      "source_note": "STALE. Lazada signed out at 9:30 AM Dec 21. Last real-time data till 23:01 Dec 17.",
+      "source_note": "STALE. Lazada signed out at 9:37 AM Dec 21. Last real-time data till 23:01 Dec 17.",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
@@ -318,7 +318,7 @@
       "platform": "lazada",
       "data_until": "23:01",
       "stale": true,
-      "stale_reason": "Lazada Seller Center was still signed out at 9:30 AM Dec 21. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 9:37 AM Dec 21. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "daily_summaries": [],
@@ -390,7 +390,7 @@
     "start": "2026-12-20T17:30+08:00",
     "end": "2026-12-21T17:30+08:00",
     "label": "Sales (5:30 PM Dec 20 – 5:30 PM Dec 21)",
-    "as_of_reading": "2026-12-21T09:32+08:00",
+    "as_of_reading": "2026-12-21T09:39+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 0,
@@ -407,7 +407,7 @@
         "note": null,
         "calendar_day_sales_php": 0,
         "calendar_day_orders": 0,
-        "last_reading_at": "2026-12-21T09:32+08:00",
+        "last_reading_at": "2026-12-21T09:39+08:00",
         "data_until": "09:00"
       },
       {
@@ -437,6 +437,6 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-21T09:32:12+08:00"
+    "computed_at": "2026-12-21T09:39:14+08:00"
   }
 }
