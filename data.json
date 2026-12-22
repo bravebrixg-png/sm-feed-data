@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-22T15:54+08:00",
-  "updated_at": "2026-12-22T15:54+08:00",
+  "generated_at": "2026-12-22T16:11+08:00",
+  "updated_at": "2026-12-22T16:11+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,20 +18,20 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "3:54 PM",
+      "last_read": "4:11 PM",
       "business_day_sales": {
-        "sales_php": 279,
-        "orders": 1,
+        "sales_php": 558,
+        "orders": 2,
         "partial": false,
         "basis": "prev_evening_plus_today",
         "note": null,
-        "calendar_day_sales_php": 279,
-        "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-22T15:54+08:00",
-        "data_until": "15:00"
+        "calendar_day_sales_php": 558,
+        "calendar_day_orders": 2,
+        "last_reading_at": "2026-12-22T16:11+08:00",
+        "data_until": "16:00"
       },
       "stale": false,
-      "data_until": "15:00"
+      "data_until": "16:00"
     },
     {
       "shop_id": "shop2",
@@ -52,7 +52,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 3:54 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 4:11 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "shop_id": "lazada1",
@@ -74,37 +74,37 @@
         "data_until": null
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 3:50 PM Dec 22. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 4:09 PM Dec 22. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261222T1554",
+      "snapshot_id": "shop1-20261222T1611",
       "shop_id": "shop1",
       "business_date": "2026-12-22",
-      "captured_at": "2026-12-22T15:54+08:00",
+      "captured_at": "2026-12-22T16:11+08:00",
       "is_sample": false,
       "source": "seller-center-dashboard",
-      "sales_total_php": 279,
+      "sales_total_php": 558,
       "ads_spent_php": null,
       "dashboard": {
         "to_process_shipment": 1,
         "processed_shipment": 0,
         "return_refund_cancel": 0,
-        "sales_today_php": 279,
-        "orders": 1,
-        "visitors": 23,
+        "sales_today_php": 558,
+        "orders": 2,
+        "visitors": 29,
         "shop_performance": "Excellent",
         "shop_performance_note": "All metrics are meeting targets",
         "penalty_points": 2,
         "penalty_points_period": "09/28/2026 to 12/27/2026",
         "banned_deboosted": 0,
-        "product_clicks": 13,
+        "product_clicks": 19,
         "ongoing_appeal": 0,
-        "conversion_rate_pct": 7.69,
-        "ads_credit_php": 870.56,
+        "conversion_rate_pct": 10.53,
+        "ads_credit_php": 866.8,
         "ads_sales_php": 558,
-        "ads_roas": 22.41
+        "ads_roas": 20.16
       },
       "counts": {
         "by_bucket": {
@@ -141,7 +141,7 @@
         },
         "total_orders": 1
       },
-      "counts_note": "3:54 PM Dec 22: To-Process 1, Processed 0, Return/Refund/Cancel 0. To Ship 1 (Instant, Ship By Today). Countdown \"Ship in 1h 54m\" read about 3:53 PM, so ship-by is about 5:47 PM. Penalty points 2. Sales 279, orders 1, data until 15:00.",
+      "counts_note": "4:11 PM Dec 22: To-Process 1, Processed 0, Return/Refund/Cancel 0. To Ship 1 (Instant). Countdown \"Ship in 1h 38m\" read about 4:09 PM, so ship-by is about 5:47 PM. Penalty points 2. Sales 558, orders 2, data until 16:00.",
       "checkpoint_1650": {
         "at": "2026-12-19T16:50:00+08:00",
         "captured_at": null,
@@ -165,14 +165,14 @@
           "picked_up_at": null
         }
       ],
-      "last_read": "3:54 PM",
-      "source_note": "Seller Centre dashboard 3:54 PM Dec 22; Shopee data until 15:00",
-      "data_until": "15:00",
+      "last_read": "4:11 PM",
+      "source_note": "Seller Centre dashboard 4:09 PM Dec 22; Shopee data until 16:00",
+      "data_until": "16:00",
       "to_ship": {
         "count": 1,
         "ship_by_known": true,
-        "status": "3:54 PM Dec 22: To Ship 1 instant order, Ship By Today. Banner: 1 instant order needs to be shipped out immediately.",
-        "countdown_text": "Ship in 1h 54m (read about 3:53 PM; ship-by about 5:47 PM)",
+        "status": "4:11 PM Dec 22: To Ship 1 instant order, Ship By Today.",
+        "countdown_text": "Ship in 1h 38m (read about 4:09 PM; ship-by about 5:47 PM)",
         "ship_by": "2026-12-22T17:47:00+08:00"
       },
       "stale": false
@@ -257,7 +257,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 3:54 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 4:11 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
@@ -326,7 +326,7 @@
       "orders_included": false,
       "orders": [],
       "last_read": "11:02 PM",
-      "source_note": "STALE. Lazada signed out at 3:39 PM Dec 22. Last real-time data till 23:01 Dec 17.",
+      "source_note": "STALE. Lazada signed out at 4:09 PM Dec 22. Last real-time data till 23:01 Dec 17.",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
@@ -335,7 +335,7 @@
       "platform": "lazada",
       "data_until": "23:01",
       "stale": true,
-      "stale_reason": "Lazada Seller Center was still signed out at 3:50 PM Dec 22. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 4:09 PM Dec 22. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "daily_summaries": [],
@@ -343,11 +343,11 @@
     {
       "notification_id": "shop1-toship-instant-20261222-1554",
       "shop_id": "shop1",
-      "captured_at": "2026-12-22T15:54+08:00",
+      "captured_at": "2026-12-22T16:11+08:00",
       "severity": "critical",
       "category": "late_shipment",
       "title": "TRESDOGS: 1 instant order to ship",
-      "detail": "To Ship 1 instant order, Ship By Today. Countdown \"Ship in 1h 54m\" at about 3:53 PM, ship-by about 5:47 PM.",
+      "detail": "To Ship 1 instant order, Ship By Today. Countdown \"Ship in 1h 38m\" at about 4:09 PM, ship-by about 5:47 PM.",
       "due_at": "2026-12-22T17:47:00+08:00"
     },
     {
@@ -397,7 +397,7 @@
       "severity": "warning",
       "category": "penalty_points",
       "title": "Lazada: 7 ongoing penalties",
-      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM Dec 17. Stale: Lazada was signed out at 3:50 PM Dec 22.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM Dec 17. Stale: Lazada was signed out at 4:09 PM Dec 22.",
       "due_at": null
     },
     {
@@ -407,7 +407,7 @@
       "severity": "warning",
       "category": "late_shipment",
       "title": "Lazada: 1 order with breach fee",
-      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM Dec 17. Stale: Lazada was signed out at 3:50 PM Dec 22.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM Dec 17. Stale: Lazada was signed out at 4:09 PM Dec 22.",
       "due_at": null
     },
     {
@@ -447,25 +447,25 @@
     "start": "2026-12-21T17:30+08:00",
     "end": "2026-12-22T17:30+08:00",
     "label": "Sales (5:30 PM Dec 21 – 5:30 PM Dec 22)",
-    "as_of_reading": "2026-12-22T15:54+08:00",
-    "total_sales_php": 279,
-    "total_orders": 1,
-    "calendar_day_total_sales_php": 279,
+    "as_of_reading": "2026-12-22T16:11+08:00",
+    "total_sales_php": 558,
+    "total_orders": 2,
+    "calendar_day_total_sales_php": 558,
     "partial": true,
     "note": "PETPROTEK MAIN: No reading today yet for PETPROTEK MAIN. lazada1: No reading today yet for lazada1.",
     "shops": [
       {
         "shop_id": "shop1",
         "label": "TRESDOGS",
-        "sales_php": 279,
-        "orders": 1,
+        "sales_php": 558,
+        "orders": 2,
         "partial": false,
         "basis": "prev_evening_plus_today",
         "note": null,
-        "calendar_day_sales_php": 279,
-        "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-22T15:54+08:00",
-        "data_until": "15:00"
+        "calendar_day_sales_php": 558,
+        "calendar_day_orders": 2,
+        "last_reading_at": "2026-12-22T16:11+08:00",
+        "data_until": "16:00"
       },
       {
         "shop_id": "shop2",
@@ -494,6 +494,6 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-22T15:54:35+08:00"
+    "computed_at": "2026-12-22T16:11:12+08:00"
   }
 }
