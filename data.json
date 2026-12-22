@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-22T22:59+08:00",
-  "updated_at": "2026-12-22T22:59+08:00",
+  "generated_at": "2026-12-22T23:59+08:00",
+  "updated_at": "2026-12-22T23:59+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "10:59 PM",
+      "last_read": "11:59 PM",
       "business_day_sales": {
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 21 – 5:30 PM Dec 22)",
@@ -64,7 +64,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 10:59 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 11:55 PM Dec 22 end-of-day reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured. No Dec 22 end-of-day reading for PETPROTEK MAIN."
     },
     {
       "shop_id": "lazada1",
@@ -97,10 +97,10 @@
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261222T2259",
+      "snapshot_id": "shop1-20261222T2359",
       "shop_id": "shop1",
       "business_date": "2026-12-22",
-      "captured_at": "2026-12-22T22:59+08:00",
+      "captured_at": "2026-12-22T23:59+08:00",
       "is_sample": false,
       "source": "business-insights + order list (home dashboard unavailable)",
       "sales_total_php": 558,
@@ -111,7 +111,7 @@
         "return_refund_cancel": 0,
         "sales_today_php": 558,
         "orders": 2,
-        "visitors": 44,
+        "visitors": 48,
         "shop_performance": "Excellent",
         "shop_performance_note": "0 Metric failed",
         "penalty_points": 2,
@@ -159,7 +159,7 @@
         },
         "total_orders": 1
       },
-      "counts_note": "10:59 PM Dec 22: To Ship 0, Shipping 3, Unpaid 0. Penalty points 2. Sales 558, orders 2, data until 22:00.",
+      "counts_note": "11:59 PM Dec 22 end-of-day: To Ship 0 (To Process 0 results), Shipping 3. Penalty points 2. Sales 558, orders 2, data until 22:00.",
       "checkpoint_1650": {
         "at": "2026-12-22T16:50:00+08:00",
         "captured_at": "2026-12-22T17:04+08:00",
@@ -185,13 +185,13 @@
           "picked_up_at": "2026-12-22T17:28+08:00"
         }
       ],
-      "last_read": "10:59 PM",
-      "source_note": "Business Insights real-time 10:59 PM Dec 22; data until 22:00. Sales came from Business Insights. To Ship and Account Health read at 10:59 PM.",
+      "last_read": "11:59 PM",
+      "source_note": "End-of-day reading. Business Insights 11:59 PM Dec 22; data until 22:00. Sales 558, orders 2. Order list and Account Health read just after midnight (12:00-12:01 AM Dec 23): To Ship 0, Shipping 3, penalty points 2, Excellent. Seller Centre home dashboard showed Page Unavailable.",
       "data_until": "22:00",
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
-        "status": "10:59 PM Dec 22: To Ship 0. Shipping 3.",
+        "status": "12:01 AM Dec 23: To Ship 0 (To Process 0). Shipping 3.",
         "countdown_text": "No to-ship countdown.",
         "ship_by": null
       },
@@ -277,7 +277,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 10:59 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 11:55 PM Dec 22 end-of-day reading Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
