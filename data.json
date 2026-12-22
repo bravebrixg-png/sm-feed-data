@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-22T22:06+08:00",
-  "updated_at": "2026-12-22T22:06+08:00",
+  "generated_at": "2026-12-22T22:29+08:00",
+  "updated_at": "2026-12-22T22:29+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "10:06 PM",
+      "last_read": "10:29 PM",
       "business_day_sales": {
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 21 – 5:30 PM Dec 22)",
@@ -33,7 +33,7 @@
         "note": null,
         "calendar_day_sales_php": 558,
         "calendar_day_orders": 2,
-        "last_reading_at": "2026-12-22T22:06+08:00",
+        "last_reading_at": "2026-12-22T22:29+08:00",
         "data_until": "22:00"
       },
       "stale": false,
@@ -64,7 +64,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 10:06 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At 10:29 PM Dec 22 Brave's PC was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "shop_id": "lazada1",
@@ -92,17 +92,17 @@
         "data_until": null
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 10:06 PM Dec 22. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 10:29 PM Dec 22. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261222T2206",
+      "snapshot_id": "shop1-20261222T2229",
       "shop_id": "shop1",
       "business_date": "2026-12-22",
-      "captured_at": "2026-12-22T22:06+08:00",
+      "captured_at": "2026-12-22T22:29+08:00",
       "is_sample": false,
-      "source": "seller-center-dashboard",
+      "source": "business-insights + order list (home dashboard unavailable)",
       "sales_total_php": 558,
       "ads_spent_php": null,
       "dashboard": {
@@ -111,7 +111,7 @@
         "return_refund_cancel": 0,
         "sales_today_php": 558,
         "orders": 2,
-        "visitors": 43,
+        "visitors": 44,
         "shop_performance": "Excellent",
         "shop_performance_note": "0 Metric failed",
         "penalty_points": 2,
@@ -191,7 +191,7 @@
       "to_ship": {
         "count": 0,
         "ship_by_known": true,
-        "status": "10:06 PM Dec 22: To Ship 0. Shipping 3.",
+        "status": "10:29 PM Dec 22: To Ship 0. Shipping 3.",
         "countdown_text": "No to-ship countdown.",
         "ship_by": null
       },
@@ -477,7 +477,7 @@
     "start": "2026-12-22T17:30+08:00",
     "end": "2026-12-23T17:30+08:00",
     "label": "Sales (5:30 PM Dec 22 – 5:30 PM Dec 23)",
-    "as_of_reading": "2026-12-22T22:06+08:00",
+    "as_of_reading": "2026-12-22T22:29+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 558,
@@ -500,7 +500,7 @@
         "note": null,
         "calendar_day_sales_php": 558,
         "calendar_day_orders": 2,
-        "last_reading_at": "2026-12-22T22:06+08:00",
+        "last_reading_at": "2026-12-22T22:29+08:00",
         "data_until": "22:00"
       },
       {
@@ -542,7 +542,7 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-22T22:06:16+08:00",
+    "computed_at": "2026-12-22T22:29:01+08:00",
     "closed_business_day": {
       "label": "Sales (5:30 PM Dec 21 – 5:30 PM Dec 22)",
       "total_sales_php": null
