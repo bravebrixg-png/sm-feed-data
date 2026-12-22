@@ -27,7 +27,7 @@
         "note": null,
         "calendar_day_sales_php": 279,
         "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-22T11:24+08:00",
+        "last_reading_at": "2026-12-22T11:31+08:00",
         "data_until": "11:00"
       },
       "stale": false,
@@ -424,7 +424,7 @@
     "start": "2026-12-21T17:30+08:00",
     "end": "2026-12-22T17:30+08:00",
     "label": "Sales (5:30 PM Dec 21 – 5:30 PM Dec 22)",
-    "as_of_reading": "2026-12-22T11:24+08:00",
+    "as_of_reading": "2026-12-22T11:31+08:00",
     "total_sales_php": 279,
     "total_orders": 1,
     "calendar_day_total_sales_php": 279,
@@ -441,7 +441,7 @@
         "note": null,
         "calendar_day_sales_php": 279,
         "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-22T11:24+08:00",
+        "last_reading_at": "2026-12-22T11:31+08:00",
         "data_until": "11:00"
       },
       {
@@ -471,6 +471,6 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-22T11:24:50+08:00"
+    "computed_at": "2026-12-22T11:31:45+08:00"
   }
 }
