@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-23T17:49+08:00",
-  "updated_at": "2026-12-23T17:49+08:00",
+  "generated_at": "2026-12-23T17:57+08:00",
+  "updated_at": "2026-12-23T17:57+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -18,7 +18,7 @@
       "label": "TRESDOGS",
       "connected": true,
       "source": "Seller Centre (box)",
-      "last_read": "5:49 PM",
+      "last_read": "5:57 PM",
       "business_day_sales": {
         "closed_business_day": {
           "label": "Sales (5:30 PM Dec 22 – 5:30 PM Dec 23)",
@@ -33,7 +33,7 @@
         "note": null,
         "calendar_day_sales_php": 558,
         "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-23T17:49+08:00",
+        "last_reading_at": "2026-12-23T17:57+08:00",
         "data_until": "17:00"
       },
       "stale": false,
@@ -64,7 +64,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 5:49 PM Dec 23 reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 5:57 PM Dec 23 reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "shop_id": "lazada1",
@@ -92,15 +92,15 @@
         "data_until": null
       },
       "data_until": "23:01",
-      "stale_reason": "Lazada Seller Center was still signed out at 5:49 PM Dec 23. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 5:57 PM Dec 23. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "snapshots": [
     {
-      "snapshot_id": "shop1-20261223T1749",
+      "snapshot_id": "shop1-20261223T1757",
       "shop_id": "shop1",
       "business_date": "2026-12-23",
-      "captured_at": "2026-12-23T17:49+08:00",
+      "captured_at": "2026-12-23T17:57+08:00",
       "is_sample": false,
       "source": "Seller Centre Business Insights, To Ship, Account Health (box)",
       "sales_total_php": 558,
@@ -159,7 +159,7 @@
         },
         "total_orders": 1
       },
-      "counts_note": "5:49 PM Dec 23: To Ship 1 (1 instant, Processed / arranged, \"Driver should arrive by 18:06 - 18:36\"; To Process 0). Shipping 2, Completed 1750. Penalty points 2 (Account Health, Excellent, 0 metrics failed, 0 ongoing appeals). Business Insights real-time Today Until 17:00 (GMT+08): Sales 558, 1 order.",
+      "counts_note": "5:57 PM Dec 23: To Ship 1 (1 instant, Processed / arranged, \"Driver has arrived\"; To Process 0). Shipping 2, Completed 1750. Penalty points 2 (Account Health, Excellent, 0 metrics failed, 0 ongoing appeals). Business Insights real-time Today Until 17:00 (GMT+08): Sales 558, 1 order.",
       "checkpoint_1650": {
         "at": "2026-12-22T16:50:00+08:00",
         "captured_at": "2026-12-22T17:04+08:00",
@@ -173,14 +173,14 @@
       },
       "orders_included": true,
       "orders": [],
-      "last_read": "5:49 PM",
-      "source_note": "5:49 PM Dec 23, tresdogs signed in. Business Insights real-time: Sales Today 558, orders 1, visitors 31, product clicks 13 (until 17:00). To Ship (To Ship 1 instant, processed, driver should arrive by 18:06-18:36; Shipping 2; Completed 1750). Account Health (Excellent, penalty points 2). No new notifications.",
+      "last_read": "5:57 PM",
+      "source_note": "5:57 PM Dec 23, tresdogs signed in. Business Insights real-time: Sales Today 558, orders 1, visitors 31, product clicks 13 (until 17:00). To Ship (To Ship 1 instant, processed, \"Driver has arrived\"; Shipping 2; Completed 1750). Account Health (Excellent, penalty points 2). No new notifications.",
       "data_until": "17:00",
       "to_ship": {
         "count": 1,
         "ship_by_known": true,
-        "status": "5:49 PM Dec 23: To Ship 1 (instant, Processed, driver should arrive by 18:06 - 18:36); Shipping 2.",
-        "countdown_text": "Driver should arrive by 18:06 - 18:36 (read 5:49 PM)",
+        "status": "5:57 PM Dec 23: To Ship 1 (instant, Processed, \"Driver has arrived\"); Shipping 2.",
+        "countdown_text": "Driver has arrived (read 5:57 PM)",
         "ship_by": "2026-12-23T18:36+08:00"
       },
       "stale": false
@@ -265,7 +265,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 5:49 PM Dec 23 reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 5:57 PM Dec 23 reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
@@ -343,7 +343,7 @@
       "platform": "lazada",
       "data_until": "23:01",
       "stale": true,
-      "stale_reason": "Lazada Seller Center was still signed out at 5:49 PM Dec 23. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
+      "stale_reason": "Lazada Seller Center was still signed out at 5:57 PM Dec 23. Values are from the last successful read at 11:02 PM Dec 17 (real time till 23:01)."
     }
   ],
   "daily_summaries": [],
@@ -354,8 +354,8 @@
       "captured_at": "2026-12-23T14:57+08:00",
       "severity": "info",
       "category": "late_shipment",
-      "title": "TRESDOGS: instant order arranged, waiting for driver",
-      "detail": "TRESDOGS To Ship still shows 1 instant order, Processed; \"Driver should arrive by 18:06 - 18:36\" (read 5:49 PM). Earlier pickup windows were 16:22 - 16:52 and 17:30 - 18:00.",
+      "title": "TRESDOGS: instant order arranged, driver has arrived",
+      "detail": "TRESDOGS To Ship still shows 1 instant order, Processed; \"Driver has arrived\" (read 5:57 PM). Earlier the pickup window was 18:06 - 18:36.",
       "due_at": "2026-12-23T18:36+08:00"
     },
     {
@@ -425,7 +425,7 @@
       "severity": "warning",
       "category": "penalty_points",
       "title": "Lazada: 7 ongoing penalties",
-      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM Dec 17. Stale: Lazada was still signed out at 5:49 PM Dec 23.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 7 ongoing penalties as of 11:02 PM Dec 17. Stale: Lazada was still signed out at 5:57 PM Dec 23.",
       "due_at": null
     },
     {
@@ -435,7 +435,7 @@
       "severity": "warning",
       "category": "late_shipment",
       "title": "Lazada: 1 order with breach fee",
-      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM Dec 17. Stale: Lazada was still signed out at 5:49 PM Dec 23.",
+      "detail": "LAZADA — PET PROTEK MAIN shows 1 order with a breach fee as of 11:02 PM Dec 17. Stale: Lazada was still signed out at 5:57 PM Dec 23.",
       "due_at": null
     },
     {
@@ -475,7 +475,7 @@
     "start": "2026-12-23T17:30+08:00",
     "end": "2026-12-24T17:30+08:00",
     "label": "Sales (5:30 PM Dec 23 – 5:30 PM Dec 24)",
-    "as_of_reading": "2026-12-23T17:49+08:00",
+    "as_of_reading": "2026-12-23T17:57+08:00",
     "total_sales_php": 0,
     "total_orders": 0,
     "calendar_day_total_sales_php": 558,
@@ -498,7 +498,7 @@
         "note": null,
         "calendar_day_sales_php": 558,
         "calendar_day_orders": 1,
-        "last_reading_at": "2026-12-23T17:49+08:00",
+        "last_reading_at": "2026-12-23T17:57+08:00",
         "data_until": "17:00"
       },
       {
@@ -540,7 +540,7 @@
         "data_until": null
       }
     ],
-    "computed_at": "2026-12-23T17:49:01+08:00",
+    "computed_at": "2026-12-23T17:57:16+08:00",
     "closed_business_day": {
       "label": "Sales (5:30 PM Dec 22 – 5:30 PM Dec 23)",
       "total_sales_php": null
