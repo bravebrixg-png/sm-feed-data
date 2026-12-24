@@ -53,7 +53,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 3:04 PM Dec 24 reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured."
+      "stale_reason": "Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). At the 3:20 PM Dec 24 reading Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured."
     },
     {
       "shop_id": "lazada1",
