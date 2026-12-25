@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-24T23:59+08:00",
-  "updated_at": "2026-12-24T23:59+08:00",
+  "generated_at": "2026-12-25T23:54+08:00",
+  "updated_at": "2026-12-25T23:54+08:00",
   "timezone": "Asia/Manila",
   "settings": {
     "monitor_start": "06:00",
@@ -32,7 +32,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "End-of-day reading ~11:59 PM Dec 24 could not be taken: TRESDOGS Seller Centre was signed out (seller login page at accounts.shopee.ph/seller/login). Values are from the last successful read at 1:39 PM Dec 24. No Dec 24 eod reading was recorded."
+      "stale_reason": "End-of-day reading ~11:53 PM Dec 25 could not be taken: TRESDOGS Seller Centre was signed out (seller login page at accounts.shopee.ph/seller/login). Values are from the last successful read at 1:39 PM Dec 24. No Dec 25 eod reading was recorded."
     },
     {
       "shop_id": "shop2",
@@ -53,7 +53,7 @@
       },
       "stale": true,
       "data_until": "13:00",
-      "stale_reason": "End-of-day reading ~11:59 PM Dec 24 could not be taken: Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured. Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). No Dec 24 eod reading was recorded."
+      "stale_reason": "End-of-day reading ~11:53 PM Dec 25 could not be taken: Brave's PC (DESKTOP-EF6DRLK) was offline, so the right-monitor Seller Centre could not be captured. Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17, data until 13:00). No Dec 25 eod reading was recorded."
     },
     {
       "shop_id": "lazada1",
@@ -163,7 +163,7 @@
         "status": "1:39 PM Dec 24: 1 to ship (Regular 1, Instant 0). Arrange drop-off / pickup by 12/26/2026 (Sat). Shipping 2, Completed 1751."
       },
       "stale": true,
-      "stale_reason": "End-of-day reading ~11:59 PM Dec 24 could not be taken: TRESDOGS Seller Centre was signed out. Values are from the last successful read at 1:39 PM Dec 24."
+      "stale_reason": "End-of-day reading ~11:53 PM Dec 25 could not be taken: TRESDOGS Seller Centre was signed out. Values are from the last successful read at 1:39 PM Dec 24."
     },
     {
       "snapshot_id": "shop2-20261217T1342",
@@ -245,7 +245,7 @@
       "orders": [],
       "data_until": "13:00",
       "stale": true,
-      "stale_reason": "End-of-day reading ~11:59 PM Dec 24 could not be taken: Brave's PC was offline. Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17)."
+      "stale_reason": "End-of-day reading ~11:53 PM Dec 25 could not be taken: Brave's PC was offline. Values are from the last readable PETPROTEK MAIN dashboard (1:42 PM Dec 17)."
     },
     {
       "snapshot_id": "lazada1-20261217T2302",
